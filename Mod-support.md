@@ -38,6 +38,7 @@ The following mods are supported (versions for **Fabric** & **Forge** should bot
 | [Iron Chests](https://www.curseforge.com/minecraft/mc-mods/iron-chests)                                         |  ✅  |  ✅  |  ✅  |  ✅  |  ✅  |  ✅  |       ❌       |
 | [Item Filters](https://www.curseforge.com/minecraft/mc-mods/item-filters)                                       |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei)                                     |  ✅  |  ✅  |  ✅  |  ✅  |  ✅  |  ✅  |       ❌       |
+| [Just Enough Resources (JER)](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer)           |  ✅  |  ❌  |  ❌  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Language Reload](https://www.curseforge.com/minecraft/mc-mods/language-reload)                                 |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Let's do Wine!](https://www.curseforge.com/minecraft/mc-mods/lets-do-wine)                                     |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [LibGui](https://github.com/CottonMC/LibGui)                                                                    |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |  ❌  |       ❌       |
