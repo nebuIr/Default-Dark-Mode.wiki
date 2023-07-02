@@ -17,6 +17,7 @@ The following mods are supported (versions for **Fabric** & **Forge** should bot
 | [Capes](https://www.curseforge.com/minecraft/mc-mods/capes)                                                     |  ✅  |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |       ❌       |
 | [Charm](https://www.curseforge.com/minecraft/mc-mods/charm)                                                     |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Cloth Config API](https://www.curseforge.com/minecraft/mc-mods/cloth-config)                                   |  ✅  |  ✅  |  ✅  |  ✅  |  ✅  |  ✅  |       ❌       |
+| [Compact Storage](https://www.curseforge.com/minecraft/mc-mods/compactstorage)                                  |  ❌  |  ✅  |  ❌  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Creative Library](https://www.curseforge.com/minecraft/mc-mods/creative-library)                               |  ❌  |  ❌  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Dank Storage](https://www.curseforge.com/minecraft/mc-mods/dank-storage)                                       |  ❌  |  ❌  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Easy Anvils](https://www.curseforge.com/minecraft/mc-mods/easy-anvils)                                         |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |  ❌  |       ❌       |
