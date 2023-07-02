@@ -57,3 +57,4 @@ The following mods are supported (versions for **Fabric** & **Forge** should bot
 | [TrashSlot](https://www.curseforge.com/minecraft/mc-mods/trashslot)                                             |  ✅  |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |       ❌       |
 | [Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack)                          |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets)                                               |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
+| [Useful Backpacks](https://www.curseforge.com/minecraft/mc-mods/useful-backpacks)                               |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
