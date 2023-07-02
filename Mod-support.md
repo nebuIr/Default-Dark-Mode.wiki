@@ -35,6 +35,7 @@ The following mods are supported (versions for **Fabric** & **Forge** should bot
 | [InmisAddon](https://www.curseforge.com/minecraft/mc-mods/inmisaddon)                                           |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Inventorio](https://www.curseforge.com/minecraft/mc-mods/inventorio)                                           |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Inventory HUD+](https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge)                              |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
+| [Inventory Profiles Next](https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next)                 |  ✅  |  ✅  |  ✅  |  ❌  |  ✅  |  ❌  |       ❌       |
 | [Inventory Sorting](https://www.curseforge.com/minecraft/mc-mods/inventory-sorting)                             |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Iron Chests](https://www.curseforge.com/minecraft/mc-mods/iron-chests)                                         |  ✅  |  ✅  |  ✅  |  ✅  |  ✅  |  ✅  |       ❌       |
 | [Item Filters](https://www.curseforge.com/minecraft/mc-mods/item-filters)                                       |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
