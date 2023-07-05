@@ -60,4 +60,5 @@ The following mods are supported (versions for **Fabric** & **Forge** should bot
 | [TrashSlot](https://www.curseforge.com/minecraft/mc-mods/trashslot)                                             |  ✅  |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |       ❌       |
 | [Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack)                          |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets)                                               |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
+| [Upgraded Shulkers](https://www.curseforge.com/minecraft/mc-mods/upgraded-shulkers)                             |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Useful Backpacks](https://www.curseforge.com/minecraft/mc-mods/useful-backpacks)                               |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
