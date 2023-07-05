@@ -44,6 +44,7 @@ The following mods are supported (versions for **Fabric** & **Forge** should bot
 | [Language Reload](https://www.curseforge.com/minecraft/mc-mods/language-reload)                                 |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Let's do Wine!](https://www.curseforge.com/minecraft/mc-mods/lets-do-wine)                                     |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [LibGui](https://github.com/CottonMC/LibGui)                                                                    |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |  ❌  |       ❌       |
+| [Lovely Snails](https://www.curseforge.com/minecraft/mc-mods/lovely-snails)                                     |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu)                                                |  ✅  |  ✅  |  ✅  |  ✅  |  ✅  |  ❌  |       ❌       |
 | [Oh The Biomes You'll Go](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-youll-go)                  |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)                                                 |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
