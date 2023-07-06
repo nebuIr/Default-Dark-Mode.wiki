@@ -9,6 +9,7 @@ The following mods are supported (versions for **Fabric** & **Forge** should bot
 | [Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)                     |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [AE2 Things](https://www.curseforge.com/minecraft/mc-mods/ae2things)                                            |  ❌  |  ❌  |  ❌  |  ✅  |  ❌  |  ❌  |       ❌       |
 | [AE2 Wireless Terminals](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2-wireless-terminals) |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
+| [Backpacked](https://www.curseforge.com/minecraft/mc-mods/backpacked)                                           |  ❌  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Bedrockify](https://www.curseforge.com/minecraft/mc-mods/bedrockify)                                           |  ✅  |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |       ❌       |
 | [Better Advancements](https://www.curseforge.com/minecraft/mc-mods/better-advancements)                         |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [BetterEnd](https://www.curseforge.com/minecraft/mc-mods/betterend)                                             |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
