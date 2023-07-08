@@ -3,7 +3,7 @@ Before submitting a mod support request, please make sure that the mod has not a
 
 The following mods are supported (versions for **Fabric** & **Forge** should both work):
 
-| Mod                                                                                                             | 1.20 | 1.19 | 1.18 | 1.17 | 1.16 | 1.15 | 1.14 and older |
+| Mod                                                                                                             | 1.20 | 1.19 | 1.18 | 1.17 | 1.16 | 1.15 | 1.12 |
 | :-------------------------------------------------------------------------------------------------------------- | :--: | :--: | :--: | :--: | :--: | :--: | :------------: |
 | [Adorn](https://www.curseforge.com/minecraft/mc-mods/adorn)                                                     |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2)                     |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
