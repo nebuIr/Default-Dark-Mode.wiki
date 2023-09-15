@@ -65,6 +65,7 @@ The following mods are supported (versions for **Fabric** & **Forge** should bot
 | [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)                         |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct)                            |  ❌  |  ❌  |  ❌  |  ❌  |  ✅  |  ❌  |       ❌       |
 | [Tom's Simple Storage](https://www.curseforge.com/minecraft/mc-mods/toms-storage)                               |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
+| [Transmog](https://www.curseforge.com/minecraft/mc-mods/transmog)                                               |  ✅  |  ❌  |  ❌  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [TrashSlot](https://www.curseforge.com/minecraft/mc-mods/trashslot)                                             |  ✅  |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |       ❌       |
 | [Traveler's Backpack](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack)                          |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
 | [Trinkets](https://www.curseforge.com/minecraft/mc-mods/trinkets)                                               |  ✅  |  ✅  |  ✅  |  ❌  |  ❌  |  ❌  |       ❌       |
